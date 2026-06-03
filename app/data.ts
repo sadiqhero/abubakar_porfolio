@@ -1,7 +1,7 @@
 export const personalInfo = {
   name: "Abubakar Ibrahim",
   role: "Full Stack Engineer",
-  tagline: "I build exceptional digital experiences for the web.",
+  tagline: "I build exceptional digital experiences for the web...",
   bio: `I'm a software engineer specializing in building scalable, high-performance web applications. With a passion for clean architecture and elegant code, I create products that live at the intersection of thoughtful engineering and exceptional user experience.`,
   bio2: `Currently, I'm a Senior Engineer at <strong class="text-bright">Stripe</strong>, where I work on developer tooling and payment infrastructure that powers millions of businesses worldwide. I'm particularly focused on building systems that are both powerful and a delight to use.`,
   bio3: `Outside of code, I enjoy hiking, contributing to open-source projects, and exploring the local coffee scene. I'm always open to new opportunities and interesting challenges.`,

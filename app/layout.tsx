@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Alex Rivera — Full Stack Engineer",
+  title: "Abubakar Ibrahim — Full Stack Engineer",
   description: "Full Stack Engineer specializing in scalable web applications and developer tooling.",
 };
 
